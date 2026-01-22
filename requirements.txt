@@ -1,0 +1,4 @@
+spacy>=3.7.0,<4.0.0
+torch>=2.2.0; platform_system != "Windows"  # opcional, para modelos maiores do spaCy
+
+
